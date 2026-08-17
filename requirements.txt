@@ -1,0 +1,9 @@
+numpy==1.26.4
+opencv-python==4.11.0.86
+Pillow>=10
+matplotlib>=3.8
+torch>=2.5
+torchvision>=0.20
+transformers>=4.50
+ultralytics>=8.4
+

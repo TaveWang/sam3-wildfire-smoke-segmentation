@@ -1,0 +1,39 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.idea/
+.vscode/
+
+# Environments and local configuration
+.env
+.env.*
+.venv/
+venv/
+env/
+
+# Datasets, checkpoints, and training artifacts
+data/
+datasets/
+checkpoints/
+weights/
+runs/
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# Archives and generated document intermediates
+*.zip
+*.tar
+*.tar.gz
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+

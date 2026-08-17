@@ -1,0 +1,8 @@
+prompt,small_iou,medium_iou,large_iou,all_iou,detection_rate
+smoke,27.22,44.58,39.90,37.02,79.4
+white smoke,5.78,20.39,20.82,15.28,35.4
+black smoke,4.10,14.44,11.62,9.93,16.6
+smoke plume,7.11,30.91,37.19,24.20,48.0
+fire smoke,1.59,12.71,16.90,9.93,19.2
+wildfire smoke,0.00,0.00,0.00,0.00,0.0
+

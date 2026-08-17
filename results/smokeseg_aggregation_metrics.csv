@@ -1,0 +1,6 @@
+method,small_iou,medium_iou,large_iou,all_iou,detection_rate
+smoke,27.22,44.58,39.90,37.02,79.4
+union,27.28,44.74,40.86,37.37,79.4
+voting_1_3,11.40,34.12,37.97,27.09,56.0
+voting_1_2,5.16,28.55,29.80,20.54,41.0
+
